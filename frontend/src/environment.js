@@ -8,6 +8,6 @@ const server =
   process.env.REACT_APP_SERVER_URL ||
   (isLocalhost
     ? "http://localhost:8000"
-    : "https://apnacollegebackend.onrender.com");
+    : "https://zoomclone-1-713e.onrender.com");
 
 export default server;
